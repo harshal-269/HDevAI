@@ -1,24 +1,29 @@
 # HDevAI
 
-HDevAI is an AI-powered chatbot built using **Spring Boot, React, and Google Gemini API**.
+HDevAI is an AI-powered chatbot built using Java, Spring Boot, React, and Google Gemini API.
 
 ## Tech Stack
 
 ### Backend
-- Java 21 & Spring Boot – Backend application.
-- WebSocket – Real-time communication.
-- Google Gemini API – Generates AI responses.
-- RestTemplate – Sends requests to Gemini API.
+- **Java 21 & Spring Boot** – Backend application and server-side logic.
+- **WebSocket** – Enables real-time communication between frontend and backend.
+- **Google Gemini API** – Generates AI-powered responses.
+- **RestTemplate** – Sends HTTP requests to the Gemini API.
 
 ### Frontend
-- React & TypeScript – Chatbot user interface.
-- Vite – Frontend development and build tool.
-- Tailwind CSS – UI styling.
-- Lucide React – Icons.
+- **React & TypeScript** – Builds the chatbot user interface.
+- **Vite** – Frontend development and build tool.
+- **Tailwind CSS** – Provides responsive UI styling.
+- **Lucide React** – Provides interface icons.
 
 ## Run Locally
 
-### 1. Clone Repository
+### Prerequisites
+- Java 21
+- Node.js and npm
+- Gemini API Key
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/harshal-269/HDevAI.git
